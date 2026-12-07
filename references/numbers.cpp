@@ -27,7 +27,8 @@ int main() {
     //      (5 * (5 + 1) * (2 * 5 + 1)) / 6
     cout << (n * (n + 1) * (2 * n + 1)) / 6 << endl;
 
-    cout << float(3)/2;
+    // ceiling formula
+    // cout << (((sum + x) - 1) / x);
     
     return 0;
 }

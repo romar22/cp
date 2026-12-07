@@ -11,6 +11,6 @@ int _gcd(int a, int b) {
 }
 
 int main() {
-    // coprime example
+    // coprime example - share no positive common factor other than 1
     cout << _gcd(2, 5);
 }

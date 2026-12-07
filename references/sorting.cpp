@@ -1,6 +1,9 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+// a > b → Descending (decreasing order) - > means larger elements first.
+// a < b → Ascending (increasing order) - < means smaller elements first.
+
 void basics() {
     // vector
     vector<int> v = {4, 2, 5, 3, 5, 8 ,3};
